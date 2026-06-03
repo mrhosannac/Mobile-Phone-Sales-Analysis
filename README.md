@@ -135,7 +135,7 @@ All analysis was done using **Pivot Tables and Pivot Charts** in Excel:
 
 ## Executive Summary Presentation
 
-The full 9-slide executive summary presentation is included in this repository. It covers all findings with stakeholder-ready framing, data-backed recommendations, and a proposed accountability framework for next steps.
+The full 7-slide executive summary presentation is included in this repository. It covers all findings with stakeholder-ready framing, data-backed recommendations, and a proposed accountability framework for next steps.
 
 ![Presentation Cover](screenshots/slide-1.jpg)
 
